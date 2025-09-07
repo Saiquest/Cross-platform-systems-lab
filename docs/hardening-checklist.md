@@ -1,0 +1,5 @@
+- [x] Enable firewall (UFW / Windows Defender / PF)
+- [x] Auto updates enabled
+- [x] Restrict SSH to management network
+- [x] Strong local passwords or key-based auth
+- [x] Service health check scripted
